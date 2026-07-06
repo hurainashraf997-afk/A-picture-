@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eBook Landing Page</title>
+    <!-- Premium clean font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        /* Top Header / Logo */
+        header {
+            text-align: center;
+            padding: 20px 0;
+            font-weight: 700;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            color: #0d2c54;
+        }
+        
+        header span {
+            color: #00cbb0;
+            font-size: 1rem;
+            vertical-align: super;
+        }
+
+        /* Main Wrapper */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Top Hero Banner Box (Light Blue Background) */
+        .hero-box {
+            background-color: #f0f6ff;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            padding: 40px;
+            margin-bottom: 50px;
+            gap: 40px;
+        }
+
+        .hero-image {
+            flex: 0 0 240px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+            border-radius: 2px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content .tag {
+            color: #0056b3;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .hero-content h1 {
+            color: #0d2c54;
+            font-size: 2.2rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        /* Content and Form Split Grid */
+        .main-layout {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        /* Left Column: Details */
+        .details-col {
+            flex: 1.2;
+        }
+
+        .details-col h2 {
+            color: #0d2c54;
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .details-col p {
+            font-size: 0.95rem;
+            color: #555555;
+            margin-bottom: 20px;
+        }
+
+        .details-col ul {
+            list-style: none;
+            padding-left: 5px;
+        }
+
+        .details-col ul li {
+            font-size: 0.95rem;
+            color: #555555;
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        /* Custom square bullet points to match screenshot */
+        .details-col ul li::before {
+            content: "■";
+            color: #0056b3;
+            font-size: 0.7rem;
+            position: absolute;
+            left: 0;
+            top: 1px;
+        }
+
+        /* Right Column: Dark Blue Form Block */
+        .form-col {
+            flex: 0.9;
+        }
+
+        .form-card {
+            background-color: #043673;
+            color: #ffffff;
+            padding: 35px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .form-card h3 {
+            text-align: center;
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-bottom: 6px;
+            color: #e0e8f5;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 10px 12px;
+            border: none;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            outline: none;
+        }
+
+        /* Submit Button (Cyan/Teal color) */
+        .btn-submit {
+            width: 100%;
+            background-color: #00ccb4;
+            color: #ffffff;
+            border: none;
+            padding: 12px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: #00b39e;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            font-size: 0.75rem;
+            color: #777777;
+            border-top: 1px solid #eeeeee;
+        }
+
+        /* Responsive Breakpoint */
+        @media (max-width: 768px) {
+            .hero-box {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 20px;
+            }
+            .hero-image {
+                flex: initial;
+                max-width: 200px;
+            }
+            .main-layout {
+                flex-direction: column;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        SESSION <span>💭</span>
+    </header>
+
+    <div class="container">
+        
+        <!-- Hero Box Container -->
+        <section class="hero-box">
+            <div class="hero-image">
+                <!-- Placeholder for the smiling woman profile in the image -->
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400" alt="Ebook Presenter">
+            </div>
+            <div class="hero-content">
+                <span class="tag">eBook</span>
+                <h1>5 Ways to Build a Website on the Cheap</h1>
+            </div>
+        </section>
+
+        <!-- Main Layout Content -->
+        <main class="main-layout">
+            
+            <!-- Left Info Panel -->
+            <section class="details-col">
+                <h2>What's Inside?</h2>
+                <p>Morbi et dolor est. Donec at dolor vehicula, molestie erat non, rutrum tellus. Vestibulum in eros non augue convallis pulvinar. Aliquam erat volutpat. Cras interdum felis at sem pharetra, sed convallis elit auctor. Nulla semper ut ante eu dapibus. Mauris dui orci, pulvinar sit amet ligula vel.</p>
+                <p>Cras interdum felis at sem pharetra, sed convallis elit auctor. Nulla semper ut ante eu dapibus. Mauris dui orci, pulvinar sit amet ligula vel.</p>
+                
+                <ul>
+                    <li>Far far away, behind the word mountains, far from the countries Vokalia</li>
+                    <li>Far far away, behind the word mountains, far from the countries Vokalia</li>
+                    <li>Far far away, behind the word mountains, far from the countries Vokalia</li>
+                </ul>
+            </section>
+
+            <!-- Right Form Panel -->
+            <section class="form-col">
+                <div class="form-card">
+                    <h3>Send me the ebook!</h3>
+                    <form action="#">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <button type="submit" class="btn-submit">Get Free Widget</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer Copyright -->
+    <footer>
+        Copyright © 2020 Rally QA. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
